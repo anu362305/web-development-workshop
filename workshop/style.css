@@ -1,0 +1,26 @@
+h1
+{
+    background-color:rgb(229, 255, 0);
+    color: blue;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 100px;
+    font-weight: bolder;
+    border: 5px solid black;
+    border-radius: 50%;
+    padding: 80px;
+    margin: 10px;
+    background-image: url("nature.jfif");
+
+    
+}
+h1:hover{
+    color:rgb(189, 12, 174);
+    background-color: brown;
+
+}
+h1:active{
+
+    color:chocolate;
+    background-color: blueviolet;
+}
